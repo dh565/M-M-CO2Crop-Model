@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Copyright (c) 2018-2026 David Helman and The Hebrew University of Jerusalem
-# Licensed under the M&M-CO2Crop Research Licence v1.0 (see LICENSE): non-commercial research use with citation; redistribution of modified versions and commercial use require the copyright holders' consent.
+# Licensed under the GNU General Public License, version 3 only (GPL-3.0-only); see LICENSE.
 """Supplement S2, Fig. S8: WheatDryFACE 2024/25 LI-600 porometer record (stomatal conductance, transpiration, leaf
 temperature) against the LI-6800 campaigns and the model, same dates, same 10:00-14:00 window.
 Source: the WheatDryFACE 2024/25 treatment files (config.WDF25_PORO_DIR), columns gs_poro (mol m-2 s-1), Tr_poro (mmol m-2 s-1),

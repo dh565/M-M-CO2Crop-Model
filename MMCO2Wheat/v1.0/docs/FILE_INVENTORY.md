@@ -1,5 +1,5 @@
 <!-- Copyright (c) 2018-2026 David Helman and The Hebrew University of Jerusalem -->
-<!-- Licensed under the M&M-CO2Crop Research Licence v1.0 (see LICENSE): non-commercial research use with citation; redistribution of modified versions and commercial use require the copyright holders' consent. -->
+<!-- Licensed under the GNU General Public License, version 3 only (GPL-3.0-only); see LICENSE. -->
 
 # File inventory — M&M-CO2Wheat v1.0
 
@@ -57,7 +57,7 @@ Per-module detail, including what calls what and which module consumes each outp
 |---|---|
 | `README.md` | the release README: what the model is, dependencies, build, run, verify, the two tolerance statements, source table, citation, licence, contact |
 | `INPUT_GUIDE.md` | the input manual: every input file, its format and units, mandatory versus defaulted, and the allowed value of every driver record |
-| `LICENSE` | M&M-CO2Crop Research Licence v1.0 |
+| `LICENSE` | GNU General Public License, version 3 only (GPL-3.0-only) |
 | `CITATION.cff` | machine-readable citation; version 1.0.0, both companion papers (submitted to Geoscientific Model Development); the DOI of this package, 10.5281/zenodo.23687586 |
 | `docs/MODULES.md` | per-module reference: role, calls, called by, outputs and consumers, time step, spatial unit |
 | `docs/ARCHITECTURE.dot` | the module call and data-flow graph, the source of truth for the diagram |

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Copyright (c) 2018-2026 David Helman and The Hebrew University of Jerusalem
-# Licensed under the M&M-CO2Crop Research Licence v1.0 (see LICENSE): non-commercial research use with citation; redistribution of modified versions and commercial use require the copyright holders' consent.
+# Licensed under the GNU General Public License, version 3 only (GPL-3.0-only); see LICENSE.
 """Part 1, Figs. 1-5.  Fig. 1 is a schematic (no data).  Figs. 2-5 read SENS_DIR/all_metrics.json, written by
 run_sensitivity.py (125 model runs with MODEL_EXE).  Output: OUT_DIR/part1_figures/<stem>.pdf|png and gmd/f01..f05.
 

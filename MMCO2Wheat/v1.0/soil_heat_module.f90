@@ -15,9 +15,9 @@
 ! Last update: 2026-10-20
 !
 !  Copyright (c) 2018-2026 David Helman and The Hebrew University of Jerusalem
-!  Licensed under the M&M-CO2Crop Research Licence v1.0 (see LICENSE): 
-!  non-commercial research use with citation; redistribution of modified versions 
-!  and commercial use require the copyright holders' consent.
+!  Licensed under the GNU General Public License, version 3 only (GPL-3.0-only); see LICENSE.
+!
+!
 !
 ! Uses: TYPES (working precision wp); SHARED (water content theta, porosity
 !       theta_0, residual theta_r, layer thicknesses tk/dz, the heat-grid state

@@ -1,4 +1,4 @@
-<!-- This file (its text) (c) 2018-2026 David Helman and The Hebrew University of Jerusalem, under the M&M-CO2Crop Research Licence v1.0 (see LICENSE). -->
+<!-- This file (its text) (c) 2018-2026 David Helman and The Hebrew University of Jerusalem, under the GNU General Public License, version 3 only (see LICENSE). -->
 <!-- The DATA TABLES in this folder are NOT under that licence: they are third-party open data redistributed under the source licences stated below (CC BY 4.0 for Braunschweig; CC0 1.0 for Maricopa). See also the licence scope in the package README.md. -->
 
 # Observation tables distributed with the scripts
@@ -9,7 +9,7 @@ The WheatDryFACE observations are **not** here; they come from the open WheatDry
 
 ## Licence of these tables, and what was changed
 
-**These tables are not covered by the M&M-CO2Crop Research Licence.** Each carries the licence of
+**These tables are not covered by the GNU General Public License that applies to the software.** Each carries the licence of
 its own source, and in both cases that licence permits the redistribution done here:
 
 * **Braunschweig** (the 16 `braunschweig/BRAUNSCHWEIG_*_obs.csv` files, and the Braunschweig rows

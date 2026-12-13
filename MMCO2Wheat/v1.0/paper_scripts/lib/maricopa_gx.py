@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Copyright (c) 2018-2026 David Helman and The Hebrew University of Jerusalem
-# Licensed under the M&M-CO2Crop Research Licence v1.0 (see LICENSE): non-commercial research use with citation; redistribution of modified versions and commercial use require the copyright holders' consent.
+# Licensed under the GNU General Public License, version 3 only (GPL-3.0-only); see LICENSE.
 """Maricopa FACE leaf gas exchange (Wall et al., 2000, 2006; archive workbook 'Physiology Gas Exchange Water Relations',
 G. W. Wall) against the model's upper (flag) leaf over the same clock window, 10:00-14:00 MST, natural light on both sides."""
 import datetime as dt

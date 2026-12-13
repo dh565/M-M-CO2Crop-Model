@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Copyright (c) 2018-2026 David Helman and The Hebrew University of Jerusalem
-# Licensed under the M&M-CO2Crop Research Licence v1.0 (see LICENSE): non-commercial research use with citation; redistribution of modified versions and commercial use require the copyright holders' consent.
+# Licensed under the GNU General Public License, version 3 only (GPL-3.0-only); see LICENSE.
 """Observed-simulated pairs for the energy-balance components, soil water, soil temperature,
 leaf gas exchange and canopy temperature at every FACE deck that measured the quantity.
 

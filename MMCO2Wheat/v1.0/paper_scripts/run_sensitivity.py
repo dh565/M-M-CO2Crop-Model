@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Copyright (c) 2018-2026 David Helman and The Hebrew University of Jerusalem
-# Licensed under the M&M-CO2Crop Research Licence v1.0 (see LICENSE): non-commercial research use with citation; redistribution of modified versions and commercial use require the copyright holders' consent.
+# Licensed under the GNU General Public License, version 3 only (GPL-3.0-only); see LICENSE.
 """Part 1, Sect. 14: the one-at-a-time sensitivity runs of M&M-CO2Wheat v1.0 on the WheatDryFACE 2024/25 cv. Ruta
 ambient-CO2 well-watered deck (the reference simulation).  The control input is the archive deck
 REF_OUTPUTS/WDF25_Ruta_aCO2_WW/input; each run is a copy of it with ONE edit, run with the model executable

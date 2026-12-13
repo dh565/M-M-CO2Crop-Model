@@ -1,5 +1,5 @@
 <!-- Copyright (c) 2018-2026 David Helman and The Hebrew University of Jerusalem -->
-<!-- Licensed under the M&M-CO2Crop Research Licence v1.0 (see LICENSE): non-commercial research use with citation; redistribution of modified versions and commercial use require the copyright holders' consent. -->
+<!-- Licensed under the GNU General Public License, version 3 only (GPL-3.0-only); see LICENSE. -->
 
 # START HERE — M&M-CO2Wheat v1.0
 

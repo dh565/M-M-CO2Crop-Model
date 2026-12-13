@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Copyright (c) 2018-2026 David Helman and The Hebrew University of Jerusalem
-# Licensed under the M&M-CO2Crop Research Licence v1.0 (see LICENSE): non-commercial research use with citation; redistribution of modified versions and commercial use require the copyright holders' consent.
+# Licensed under the GNU General Public License, version 3 only (GPL-3.0-only); see LICENSE.
 """Maricopa hourly energy-balance / canopy-temperature pairs: observations (maricopa_eb_hourly.csv, extracted from the
 Kimball et al. archive workbooks by extract_maricopa_eb.py) against the model's hourly_energy_balance.csv of each
 Maricopa deck, matched on calendar date and hour (hour ending)."""

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Copyright (c) 2018-2026 David Helman and The Hebrew University of Jerusalem
-# Licensed under the M&M-CO2Crop Research Licence v1.0 (see LICENSE): non-commercial research use with citation; redistribution of modified versions and commercial use require the copyright holders' consent.
+# Licensed under the GNU General Public License, version 3 only (GPL-3.0-only); see LICENSE.
 """Part 2 figures of M&M-CO2Wheat v1.0 at the three FACE experiments: shared style, observation
 access and the figure functions (Figs. 2, 4-9 and 11 of Part 2; Fig. S6 of Supplement S2).
 

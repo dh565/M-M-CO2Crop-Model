@@ -5,7 +5,7 @@ version: "1.0.0"
 date-released: "2026-11-18"
 abstract: "M&M-CO2Wheat v1.0 is a mechanistic, point-scale wheat model in which carbon, nitrogen, water and energy are solved as one coupled system: a three-node canopy-soil-airspace surface energy balance with a solved canopy airspace, hourly two-leaf-class Farquhar-Busch photosynthesis with Leuning stomatal conductance, a one-dimensional mixed-form Richards soil-water solver, one-dimensional soil heat conduction, a daily organ-level carbon and nitrogen economy with an organ-resolved canopy, residue and mineral soil nitrogen, and a six-element grain mineral economy. It was built to predict the responses of wheat yield and grain quality to elevated CO2, water supply, temperature and nitrogen, and is evaluated at three wheat FACE experiments."
 type: software
-license: LicenseRef-MMCO2Crop-Research-1.0
+license: GPL-3.0-only
 doi: "10.5281/zenodo.23687586"
 repository-code: "https://github.com/dh565/M-M-CO2Crop-Model"
 url: "https://github.com/dh565/M-M-CO2Crop-Model"

@@ -1,5 +1,5 @@
 <!-- Copyright (c) 2018-2026 David Helman and The Hebrew University of Jerusalem -->
-<!-- Licensed under the M&M-CO2Crop Research Licence v1.0 (see LICENSE): non-commercial research use with citation; redistribution of modified versions and commercial use require the copyright holders' consent. -->
+<!-- Licensed under the GNU General Public License, version 3 only (GPL-3.0-only); see LICENSE. -->
 
 # M&M-CO2Wheat v1.0
 
@@ -383,7 +383,7 @@ They are not part of this archive.
 
 ## Licence
 
-**M&M-CO2Crop Research Licence v1.0** — see `LICENSE`, the authoritative text. It covers
+**GNU General Public License, version 3 only (GPL-3.0-only)** — see `LICENSE`, the full text. It covers
 the **software**: the Fortran source, the `Makefile`, the tools and scripts, and the
 documentation of this archive. It does **not** cover the observation files listed under
 "Observation data in this package" above, which carry the licence of their own source
@@ -392,14 +392,15 @@ Braunschweig tables under `paper_scripts/observations/braunschweig/` are aggrega
 Manderscheid et al. (2020), doi 10.18174/odjar.v6i0.16397, **CC BY 4.0**; the Maricopa
 tables under `paper_scripts/observations/maricopa/` are derived from the Harvard Dataverse
 deposit doi 10.7910/DVN/YRTQ3Z of Kimball et al. (2017), **CC0 1.0**. The two
-`observations/*_braunschweig_maricopa.csv` tables mix both and follow the stricter, CC BY 4.0. In short, for the software:
-non-commercial research and teaching use is free, with citation of the two papers above;
-redistribution in any form, original or modified, needs the copyright holders' written
-consent; commercial use needs a separate licence; the software comes with no warranty; and
-reading the source for scientific review, replication and verification is permitted
-without restriction.
+`observations/*_braunschweig_maricopa.csv` tables mix both and follow the stricter, CC BY 4.0. In short, for the software: you may use, study, modify and redistribute it, including
+commercially, under the terms of the GPL; modified versions that you distribute must be
+released under the same licence, with their source code, and must state that they were
+changed; and the software comes with no warranty.
 
-SPDX-style identifier used in `CITATION.cff`: `LicenseRef-MMCO2Crop-Research-1.0`.
+Citation request (not a licence condition): please cite the two papers named in
+`CITATION.cff` when you use the model in published work.
+
+SPDX identifier used in `CITATION.cff`: `GPL-3.0-only`.
 
 Copyright (c) 2018-2026 David Helman and The Hebrew University of Jerusalem.
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Copyright (c) 2018-2026 David Helman and The Hebrew University of Jerusalem
-# Licensed under the M&M-CO2Crop Research Licence v1.0 (see LICENSE): non-commercial research use with citation; redistribution of modified versions and commercial use require the copyright holders' consent.
+# Licensed under the GNU General Public License, version 3 only (GPL-3.0-only); see LICENSE.
 """Supplement S2, Fig. S7: Maricopa soil temperature profiles (one instrumented plot per treatment, 1-40 cm, hourly;
 Kimball et al. 1999/2017 energy-balance workbooks) against the model's daily soil temperature interpolated to the
 sensor depths.  Panels (j, k) of Fig. 2 of Part 2 use obs_daily() and model_daily() of this module."""

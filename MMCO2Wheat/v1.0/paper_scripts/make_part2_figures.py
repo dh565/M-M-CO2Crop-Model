@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Copyright (c) 2018-2026 David Helman and The Hebrew University of Jerusalem
-# Licensed under the M&M-CO2Crop Research Licence v1.0 (see LICENSE): non-commercial research use with citation; redistribution of modified versions and commercial use require the copyright holders' consent.
+# Licensed under the GNU General Public License, version 3 only (GPL-3.0-only); see LICENSE.
 """Part 2, Figs. 1-11: draws every figure from the reference-outputs archive and writes it twice,
 under its descriptive name (OUT_DIR/part2_figures/<stem>.pdf|png) and as f01..f11 (OUT_DIR/part2_figures/gmd/).
 
