@@ -58,7 +58,7 @@ Per-module detail, including what calls what and which module consumes each outp
 | `README.md` | the release README: what the model is, dependencies, build, run, verify, the two tolerance statements, source table, citation, licence, contact |
 | `INPUT_GUIDE.md` | the input manual: every input file, its format and units, mandatory versus defaulted, and the allowed value of every driver record |
 | `LICENSE` | GNU General Public License, version 3 only (GPL-3.0-only) |
-| `CITATION.cff` | machine-readable citation; version 1.0.0, both companion papers (submitted to Geoscientific Model Development); the DOI of this package, 10.5281/zenodo.23687586 |
+| `CITATION.cff` | machine-readable citation; version 1.0.0, both companion papers (submitted to Geoscientific Model Development); the DOI of this package, 10.5281/zenodo.25147403 |
 | `docs/MODULES.md` | per-module reference: role, calls, called by, outputs and consumers, time step, spatial unit |
 | `docs/ARCHITECTURE.dot` | the module call and data-flow graph, the source of truth for the diagram |
 | `docs/ARCHITECTURE.png` | the rendered diagram: modules as boxes grouped by time step, arrows labelled with the main variables |

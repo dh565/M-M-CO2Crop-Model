@@ -3,13 +3,13 @@
 # MD5 checksums of every file shipped in MMCO2Wheat_v1.0 (publication package)
 # M&M-CO2Wheat v1.0, release branch release-v1.0-20261118 (PROVENANCE.md) ; paths relative to this file ; the two MD5SUMS files (this one and testcase/MD5SUMS) are not listed
 2a27e3d572387e5025f8a6889c8923fc  CANOPY_MODEL.f90
-64b1eabc68c4a389e58d6f45f2f7500d  CITATION.cff
+441cab99c2e39dddf57f0080bc49a1da  CITATION.cff
 862ddf6221a83a5bcab5c5953a011cc8  INPUT_GUIDE.md
 1ebbd3e34237af26da5dc08a4e440464  LICENSE
 936891e58a0dd0724f4bdecd446f3b9b  Makefile
 e074b7f372d28a9184f3c6eb034661b7  PROVENANCE.md
-b488669ea30b433c566197ab7142ddfe  PUBLICATION_README.md
-84b3927afa97de98008c853bef5d082d  README.md
+67e1dbc5c851339f5911f04853639a27  PUBLICATION_README.md
+2edab3624bdb2a5f48d8e22ab164ae28  README.md
 2f27d0057db167ba5459279b71efdf11  SHARED.f90
 c7943f69e1f201fa3a890cb695082793  TYPES.f90
 a7b20f2ff215d3990094f6ff29feb0a7  assim.f90
@@ -563,7 +563,7 @@ a11a1ec83ad4eac9322a88f4a996acbd  decks/WDF25_Zahir_eCO2_WW/input/presow_daily.c
 a57440eaee04c13c56a01e0f628ce122  decks/WDF25_Zahir_eCO2_WW/input/tsoil_init.csv
 e376fa7a980711b5fbacf689e2bb2605  docs/ARCHITECTURE.dot
 efac7271b130e12357547b2bb6d49520  docs/ARCHITECTURE.png
-222c584a7cf82a6bde0abc06f0460e47  docs/FILE_INVENTORY.md
+4dbbc987f8d0936d81178631bb4488bc  docs/FILE_INVENTORY.md
 4b397aab1c4a77da8f0c5202262e9d5d  docs/MODULES.md
 7e0d77ebcaff244d29f39fd6deb6ab74  docs/START_HERE.md
 8aebde9d2b857e09918384efd1c9f815  docs/V1_CONFIGURATION_driver_main_v1.0.txt

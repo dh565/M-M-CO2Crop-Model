@@ -71,4 +71,4 @@ data in this package", lists each file and its level.
 
 `LICENSE` and `CITATION.cff`. The model is M&M-CO2Wheat v1.0, part of the M&M-CO2Crop
 family. The two companion papers are submitted to Geoscientific Model Development; the DOI of this
-package is https://doi.org/10.5281/zenodo.23687586.
+package is https://doi.org/10.5281/zenodo.25147403.

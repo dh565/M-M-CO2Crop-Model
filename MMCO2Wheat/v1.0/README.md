@@ -330,7 +330,7 @@ The WheatDryFACE experiment and its measurements:
 > Helman, D., and Mulero, G. (2026b). WheatDryFACE free-air CO2 enrichment experiment, Israel, 2022/23–2024/25: raw sensor and image data. Zenodo [data set],
 > https://doi.org/10.5281/zenodo.24352486.
 
-Zenodo records: this package https://doi.org/10.5281/zenodo.23687586; the reference outputs of the 38 decks
+Zenodo records: this package https://doi.org/10.5281/zenodo.25147403; the reference outputs of the 38 decks
 https://doi.org/10.5281/zenodo.24373926; the WheatDryFACE observations in ICASA format, Helman and Mulero (2026a),
 https://doi.org/10.5281/zenodo.24352317, and the raw sensor and image data, Helman and Mulero (2026b),
 https://doi.org/10.5281/zenodo.24352486; the WheatDryFACE observation tables in the layout read by
@@ -338,7 +338,7 @@ https://doi.org/10.5281/zenodo.24352486; the WheatDryFACE observation tables in 
 
 `CITATION.cff` carries the same information in machine-readable form. The two companion
 papers are listed as submitted to Geoscientific Model Development, without a DOI; the DOI of this
-package is 10.5281/zenodo.23687586. The file was parsed with Ruby's YAML
+package is 10.5281/zenodo.25147403. The file was parsed with Ruby's YAML
 parser, which accepted it (PyYAML is not installed on the release machine).
 
 ---
